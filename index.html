@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumen Studio — Photography Studio</title>
+<meta name="description" content="Lumen Studio — wedding, pre-wedding, maternity, baby shoot, birthday, event and passport photography. Every frame, a story worth keeping.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!--
+  EmailJS lets this static site send real emails to the shop owner
+  with no backend server. Uncomment the line below AFTER you've created
+  a free account at https://www.emailjs.com and set your keys in script.js
+  (see the comment block above the form-handling code in script.js).
+-->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> -->
+</head>
+
+<body>
+
+<!-- ============ CUSTOM CURSOR / LOADER (optional aesthetic) ============ -->
+<div class="page-loader" id="pageLoader" aria-hidden="true">
+  <span class="loader-mark">L·S</span>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">Lumen<span>Studio</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about"><span class="nav-num">01</span>About</a>
+      <a href="#services"><span class="nav-num">02</span>Services</a>
+      <a href="#portfolio"><span class="nav-num">03</span>Portfolio</a>
+      <a href="#pricing"><span class="nav-num">04</span>Packages</a>
+      <a href="#testimonials"><span class="nav-num">05</span>Reviews</a>
+      <a href="#contact"><span class="nav-num">06</span>Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-ghost nav-cta">Enquire</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1974&auto=format&fit=crop" alt="Bride and groom portrait in golden light" loading="eager">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow reveal">Est. 2014 — Coimbatore, Tamil Nadu</p>
+    <h1 class="hero-title reveal">
+      Every frame,<br>a story worth <em>keeping.</em>
+    </h1>
+    <p class="hero-sub reveal">
+      A boutique photography studio for weddings, portraits, maternity and the
+      quiet, in-between moments of everyday life.
+    </p>
+    <div class="hero-actions reveal">
+      <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+      <a href="#contact" class="btn btn-outline-light">Enquire Now</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"><i></i></div>
+  </div>
+
+  <div class="sprocket-strip" aria-hidden="true"></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal-left">
+      <div class="frame-tag">Frame Nº 01</div>
+      <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?q=80&w=1974&auto=format&fit=crop" alt="Photographer adjusting a medium format camera">
+    </div>
+
+    <div class="about-copy reveal-right">
+      <p class="eyebrow">01 — About the studio</p>
+      <h2>We photograph light,<br>not just moments.</h2>
+      <p class="lede">
+        Lumen Studio began as a single darkroom above a Coimbatore print shop
+        and grew into a full-service studio without losing that habit of
+        looking closely. We still shoot the way we did on our first roll of
+        film — deliberately, and with restraint.
+      </p>
+      <p>
+        Every shoot is handled by a small, consistent team — one photographer,
+        one second shooter, one editor — so the person behind the camera on
+        your wedding day is the same person who hands you the final gallery.
+      </p>
+
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="12">0</span>
+          <span class="stat-label">Years in practice</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="640">0</span>
+          <span class="stat-label">Weddings shot</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="98">0</span>
+          <span class="stat-label">% client referrals</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section" id="services">
+  <div class="container">
+    <p class="eyebrow center">02 — What we shoot</p>
+    <h2 class="section-title center">Services, at a glance</h2>
+    <p class="section-sub center">
+      Eight ways we've learned to hold a moment still. Every package is
+      built around your day, not a template.
+    </p>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <span class="service-num">01</span>
+        <h3>Wedding</h3>
+        <p>Full-day coverage of ceremony, reception and the small rituals in between — candid first, posed second.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">02</span>
+        <h3>Pre-Wedding</h3>
+        <p>A relaxed, styled session at a location that means something to you — before the schedule of the big day takes over.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">03</span>
+        <h3>Baby Shoot</h3>
+        <p>Soft, natural-light portraits at your baby's pace, in-studio or at home, with props kept simple and skin tones true.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">04</span>
+        <h3>Maternity</h3>
+        <p>Gentle, flattering portraiture that documents this window of time — indoors, outdoors, or both.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">05</span>
+        <h3>Birthday</h3>
+        <p>Candid coverage of milestone birthdays and children's parties — the cake, the chaos, the quiet bits after.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">06</span>
+        <h3>Events</h3>
+        <p>Corporate functions, engagements, housewarmings and celebrations — documented without getting in the way.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">07</span>
+        <h3>Passport &amp; ID Photos</h3>
+        <p>Same-day passport, visa and government-ID photography to exact size and background specifications.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-num">08</span>
+        <h3>Portrait &amp; Studio</h3>
+        <p>Individual and family portraits shot in-studio with controlled lighting, for print or profile.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO / GALLERY ============ -->
+<section class="portfolio section" id="portfolio">
+  <div class="container">
+    <p class="eyebrow center">03 — Selected work</p>
+    <h2 class="section-title center">Contact sheet</h2>
+    <p class="section-sub center">A small selection, pulled from full galleries. Click a frame to enlarge.</p>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="wedding">Wedding</button>
+      <button class="filter-btn" data-filter="portrait">Portrait</button>
+      <button class="filter-btn" data-filter="maternity">Maternity &amp; Baby</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <!-- populated by script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">&#8250;</button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <p class="eyebrow center">04 — Packages</p>
+    <h2 class="section-title center">Choose your format</h2>
+    <p class="section-sub center">
+      Named the way we still think about it — the bigger the format, the more of the day we capture.
+    </p>
+
+    <div class="pricing-grid">
+
+      <div class="price-card reveal">
+        <p class="price-format">35mm</p>
+        <h3>Essential</h3>
+        <p class="price-amount">₹25,000 <span>onward</span></p>
+        <ul class="price-features">
+          <li>4 hours of coverage</li>
+          <li>1 photographer</li>
+          <li>200+ edited digital photos</li>
+          <li>Private online gallery</li>
+          <li>Delivery in 3 weeks</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Enquire</a>
+      </div>
+
+      <div class="price-card featured reveal">
+        <p class="price-badge">Most booked</p>
+        <p class="price-format">Medium Format</p>
+        <h3>Signature</h3>
+        <p class="price-amount">₹65,000 <span>onward</span></p>
+        <ul class="price-features">
+          <li>Full-day coverage</li>
+          <li>2 photographers + 1 assistant</li>
+          <li>500+ edited digital photos</li>
+          <li>Cinematic highlight film</li>
+          <li>Printed 12x18 album</li>
+          <li>Delivery in 4 weeks</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Enquire</a>
+      </div>
+
+      <div class="price-card reveal">
+        <p class="price-format">Large Format</p>
+        <h3>Heirloom</h3>
+        <p class="price-amount">₹1,45,000 <span>onward</span></p>
+        <ul class="price-features">
+          <li>Multi-day / multi-event coverage</li>
+          <li>3 photographers + editing lead</li>
+          <li>Full unedited + curated gallery</li>
+          <li>Feature film + teaser reel</li>
+          <li>Premium leather-bound album</li>
+          <li>Priority delivery in 2 weeks</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Enquire</a>
+      </div>
+
+    </div>
+    <p class="price-note">Prices vary by season and location. Custom quotes available for all services — ask us for a detailed estimate.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <p class="eyebrow center">05 — In their words</p>
+    <h2 class="section-title center">Clients on Lumen</h2>
+
+    <div class="testi-slider" id="testiSlider">
+
+      <div class="testi-track" id="testiTrack">
+
+        <blockquote class="testi-card">
+          <p>They photographed our wedding like they'd known our family for years. Three years on, the album still makes my mother cry — the good kind.</p>
+          <footer>
+            <span class="testi-name">Anjali &amp; Karthik</span>
+            <span class="testi-role">Wedding, Coimbatore</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testi-card">
+          <p>Our daughter was six weeks old and impossible to plan around. The team worked entirely at her pace and somehow still delivered the calmest, most beautiful gallery.</p>
+          <footer>
+            <span class="testi-name">Divya Ramesh</span>
+            <span class="testi-role">Baby Shoot</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testi-card">
+          <p>Needed passport photos same evening for a visa deadline — in and out in fifteen minutes, and they still managed to make it look effortless.</p>
+          <footer>
+            <span class="testi-name">Suresh Nair</span>
+            <span class="testi-role">Passport Photography</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testi-card">
+          <p>Booked them for our maternity shoot on a friend's recommendation. Every single frame felt considered, nothing generic or over-posed.</p>
+          <footer>
+            <span class="testi-name">Meera Iyer</span>
+            <span class="testi-role">Maternity</span>
+          </footer>
+        </blockquote>
+
+      </div>
+
+      <div class="testi-controls">
+        <button id="testiPrev" aria-label="Previous testimonial">&#8249;</button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button id="testiNext" aria-label="Next testimonial">&#8250;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact section" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info reveal-left">
+      <p class="eyebrow">06 — Get in touch</p>
+      <h2>Let's plan your shoot</h2>
+      <p class="lede">
+        Tell us the date, the occasion and roughly what you're picturing —
+        we'll get back to you within one business day with availability and
+        a detailed quote.
+      </p>
+
+      <ul class="info-list">
+        <li>
+          <span class="info-label">Phone</span>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+        </li>
+        <li>
+          <span class="info-label">Email</span>
+          <a href="mailto:hello@lumenstudio.in">hello@lumenstudio.in</a>
+        </li>
+        <li>
+          <span class="info-label">Studio</span>
+          <span>123, Race Course Road, RS Puram,<br>Coimbatore, Tamil Nadu – 641002</span>
+        </li>
+        <li>
+          <span class="info-label">Hours</span>
+          <span>Tue – Sun, 10:00 AM – 7:00 PM<br>Closed Mondays</span>
+        </li>
+      </ul>
+
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+
+    <form class="enquiry-form reveal-right" id="enquiryForm" novalidate>
+      <p class="eyebrow">Send an enquiry</p>
+      <h3>We'll reply within 24 hours</h3>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" required autocomplete="name">
+          <span class="field-error">Please enter your name.</span>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel">
+          <span class="field-error">Please enter a valid phone number.</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="field-error">Please enter a valid email.</span>
+        </div>
+        <div class="field">
+          <label for="eventDate">Event date</label>
+          <input type="date" id="eventDate" name="eventDate">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Wedding</option>
+            <option>Pre-Wedding</option>
+            <option>Baby Shoot</option>
+            <option>Maternity</option>
+            <option>Birthday</option>
+            <option>Events</option>
+            <option>Passport / ID Photos</option>
+            <option>Portrait / Studio</option>
+            <option>Other</option>
+          </select>
+          <span class="field-error">Please select a service.</span>
+        </div>
+        <div class="field">
+          <label for="budget">Approximate budget</label>
+          <select id="budget" name="budget">
+            <option value="" selected>Prefer not to say</option>
+            <option>Under ₹25,000</option>
+            <option>₹25,000 – ₹65,000</option>
+            <option>₹65,000 – ₹1,45,000</option>
+            <option>₹1,45,000+</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Tell us about your shoot</label>
+        <textarea id="message" name="message" rows="4" placeholder="Location, guest count, any specific requests..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary form-submit" id="formSubmit">
+        <span class="btn-text">Send Enquiry</span>
+        <span class="btn-loader" aria-hidden="true"></span>
+      </button>
+
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-fallback">
+        Prefer email directly? Write to
+        <a href="mailto:hello@lumenstudio.in">hello@lumenstudio.in</a>
+      </p>
+    </form>
+
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo">Lumen<span>Studio</span></a>
+      <p>Photography for weddings, families and the everyday, based in Coimbatore.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Packages</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+919876543210">+91 98765 43210</a>
+      <a href="mailto:hello@lumenstudio.in">hello@lumenstudio.in</a>
+      <a href="#contact">Send an enquiry</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; <span id="year"></span> Lumen Studio. All rights reserved.</p>
+      <button id="backToTop" aria-label="Back to top">Back to top &uarr;</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
